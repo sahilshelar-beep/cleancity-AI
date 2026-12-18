@@ -1,0 +1,10 @@
+.env
+.env.*
+*.bak
+*.backup
+*.log
+*.dump
+*.db
+*.sqlite
+node_modules/
+__pycache__/
